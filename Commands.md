@@ -37,14 +37,14 @@ Exit, Quit | Exits TabletDriver | Exit
 FilterTester, Tester | Enables the filter testing tool | FilterTester [boolean]
 FilterTimerInterval, Interval, TimerInterval    | Sets the filter rate | FilterTimerInterval [float]
 ForceLowLatencyAudio | Forces low latency audio | ForceLowLatencyAudio [boolean]
-GetCommands | Gets all commands 
+GetCommands | Gets all commands | GetCommands
 GetDeviceStrings, GetString, GetStrings | Returns a range of device values from the current tablet's device strings. Useful for tablet identification | GetDeviceStrings [int] [int]
 GetFeature | Returns features available to the tablet.
 GravityFilter, Gravity | Enables the gravity filter | GravityFilter [float]
 Height | Sets the physical height of the tablet's working area in millimeters. | Height [float]
 Help | Returns help for commands (incomplete) | Help [string]
 HIDList | Returns all active HID devices | HIDList
-HIDTablet | Defines a tablet connected through a HID interface by its UID | HIDTablet [uid]
+HIDTablet | Defines a tablet connected through a HID interface by its VID, PID, HID usage page, and HID usage. | HIDTablet [VID] [PID] [HIDUsagePage] [HIDUsage]
 IgnoreMask | Toggles the use of the mask | IgnoreMask [boolean]
 Include | Reads commands from a file name | Include [string]
 Information, Info | Returns information about the current tablet configuration | Information
@@ -76,7 +76,7 @@ ReportLength | Sets the tablet's report rate in ms | ReportLength [int]
 RequestSettings |
 RequestStartup |
 Rotate | Sets the tablet rotation matrix | Rotate [matrix]
-ScreenArea | Sets the screen area that the tablet bounds to | ScreenArea [matrix] {matrix+}
+ScreenArea | Sets the screen area that the tablet bounds to | ScreenArea [matrix] {matrixN}
 ScreenMapCount |
 ScrollAcceleration, ScrollAcc |
 ScrollDrag |
@@ -92,7 +92,7 @@ TabletArea, Area | Sets the tablet bounds area | TabletArea [matrix]
 TabletDataFormat, Format, TabletFormat |
 TabletName, Name | Sets the name of the current tablet | TabletName [string]
 TabletValid | Returns whether the current tablet configuration is a valid configuration | TabletValid
-USBTablet | Defines a tablet connected through an USB interface by its UID | USBTablet
+USBTablet | Defines a tablet connected through an USB interface by its GUID | USBTablet [GUID]
 USBWrite |
 Wait | Waits a specified amount of time in milliseconds | Wait [float]
 Width |
