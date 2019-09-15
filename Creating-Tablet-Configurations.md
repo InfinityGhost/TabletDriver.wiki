@@ -9,8 +9,8 @@ It is good to know right from the start a few things. These will be used later o
 
 An easy way to calculate the maximum X and Y resolutions (if they are not listed) is to use the LPI listed on the store page and use the following formulas:
 ```
-MaxX = (width) * LPI
-MaxY = (height) * LPI
+MaxX = (width / 25.4) * LPI
+MaxY = (height / 25.4) * LPI
 ```
 
 After that, the first decision that matters quite a bit - picking a configuration type. The two types of configurations that are available currently:
