@@ -1,5 +1,4 @@
 # Getting started
-All tablet configurations have 
 It is good to know right from the start a few things. These will be used later on to make the areas both accurate and perfectly shaped. The easiest way to obtain these is through the tablet's website under specifications.
 - Actual tablet area width (mm)
 - Actual tablet area height (mm)
